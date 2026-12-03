@@ -4,6 +4,20 @@
 
 ---
 
+## 界面与架构预览
+
+### 实时对话与证据溯源工作台
+![知医实时对话界面](docs/images/chat_ui.png)
+
+<details>
+<summary>点击展开：系统路由与检索架构全景图</summary>
+
+![知医架构与检索流程](docs/images/architecture.png)
+
+</details>
+
+---
+
 ## 核心特性
 
 | 模块 | 核心能力 |
