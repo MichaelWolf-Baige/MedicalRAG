@@ -1,9 +1,0 @@
-# Python 3.10-3.12; local CPU deployment
-fastapi>=0.115,<1
-uvicorn>=0.30,<1
-python-multipart>=0.0.20,<1
-sentence-transformers>=3,<6
-numpy>=1.24,<3
-PyMuPDF>=1.24,<2
-requests>=2.31,<3
-beautifulsoup4>=4.12,<5
