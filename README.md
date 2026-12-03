@@ -4,13 +4,22 @@
 
 ---
 
-## 界面与架构预览
+## 界面与实测演示
 
-### 实时对话与证据溯源工作台
-![知医实时对话界面](docs/images/chat_ui.png)
+以下截图与动图均由本地启动真实服务并调用 Ollama 端侧模型实时运行录制。
+
+### 端侧实时医学问答与处理链路追踪
+![知医实时问答界面](docs/images/chat_ui.png)
+
+### 功能全流程导览动图
+![知医界面导览动图](docs/images/walkthrough.gif)
 
 <details>
-<summary>点击展开：系统路由与检索架构全景图</summary>
+<summary>点击展开：多轮连续追问、初始工作台与系统架构全景图</summary>
+
+![多轮连续追问](docs/images/chat_multiturn.png)
+
+![初始就绪工作台](docs/images/home_ready.png)
 
 ![知医架构与检索流程](docs/images/architecture.png)
 
